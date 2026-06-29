@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ROOT THEORY® — Rooted in Heritage. Designed for Tomorrow.</title>
+  <meta name="description" content="Premium sustainable streetwear rooted in artistic heritage. Limited drops. Worldwide." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    <p>FREE SHIPPING ON ORDERS ABOVE ₹1999 &nbsp;·&nbsp; LIMITED DROPS — ONCE IT'S GONE, IT'S GONE &nbsp;·&nbsp; WORLDWIDE SHIPPING</p>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="header-inner">
+
+      <!-- LEFT NAV -->
+      <nav class="nav-left">
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links desktop-nav">
+          <li class="has-mega">
+            <a href="#collections">COLLECTIONS</a>
+            <div class="mega-menu">
+              <div class="mega-inner">
+                <div class="mega-col">
+                  <h4>BY DROP</h4>
+                  <ul>
+                    <li><a href="#drop001">001 — INDIGO</a></li>
+                    <li><a href="#drop002">002 — MOSAIC</a></li>
+                    <li><a href="#drop003">003 — LOOM</a></li>
+                    <li><a href="#drop004">004 — RUNE</a></li>
+                    <li><a href="#drop005">005 — SAHARA</a></li>
+                  </ul>
+                </div>
+                <div class="mega-col">
+                  <h4>BY CATEGORY</h4>
+                  <ul>
+                    <li><a href="#tees">Oversized Tees</a></li>
+                    <li><a href="#hoodies">Heavyweight Hoodies</a></li>
+                    <li><a href="#cargo">Cargo Pants</a></li>
+                    <li><a href="#jackets">Utility Jackets</a></li>
+                    <li><a href="#overshirts">Overshirts</a></li>
+                    <li><a href="#accessories">Accessories</a></li>
+                  </ul>
+                </div>
+                <div class="mega-col mega-featured">
+                  <div class="mega-img-box">
+                    <div class="mega-img-placeholder">
+                      <span class="drop-label">NEW DROP</span>
+                      <p class="drop-name">003 — LOOM</p>
+                      <p class="drop-sub">Inspired by Indian handloom</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li><a href="#new-arrivals">NEW ARRIVALS</a></li>
+          <li><a href="#story">OUR STORY</a></li>
+        </ul>
+      </nav>
+
+      <!-- LOGO -->
+      <a href="/" class="logo">
+        <svg class="logo-svg" viewBox="0 0 220 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Tree ring emblem -->
+          <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <circle cx="24" cy="24" r="14" stroke="currentColor" stroke-width="1" fill="none"/>
+          <circle cx="24" cy="24" r="8" stroke="currentColor" stroke-width="0.8" fill="none"/>
+          <circle cx="24" cy="24" r="3" fill="currentColor"/>
+          <!-- ROOT THEORY text -->
+          <text x="54" y="20" font-family="'Bebas Neue', sans-serif" font-size="18" fill="currentColor" letter-spacing="3">ROOT</text>
+          <text x="54" y="40" font-family="'Bebas Neue', sans-serif" font-size="18" fill="currentColor" letter-spacing="3">THEORY</text>
+        </svg>
+      </a>
+
+      <!-- RIGHT NAV -->
+      <div class="nav-right">
+        <button class="icon-btn" aria-label="Search">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <button class="icon-btn" aria-label="Account">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" aria-label="Cart">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- MOBILE NAV DRAWER -->
+    <div class="mobile-nav" id="mobileNav">
+      <button class="mobile-nav-close" id="navClose">✕</button>
+      <ul>
+        <li><a href="#collections" onclick="closeMobileNav()">COLLECTIONS</a></li>
+        <li class="mobile-submenu-toggle">
+          <span>BY DROP</span>
+          <ul>
+            <li><a href="#drop001" onclick="closeMobileNav()">001 — INDIGO</a></li>
+            <li><a href="#drop002" onclick="closeMobileNav()">002 — MOSAIC</a></li>
+            <li><a href="#drop003" onclick="closeMobileNav()">003 — LOOM</a></li>
+            <li><a href="#drop004" onclick="closeMobileNav()">004 — RUNE</a></li>
+            <li><a href="#drop005" onclick="closeMobileNav()">005 — SAHARA</a></li>
+          </ul>
+        </li>
+        <li><a href="#new-arrivals" onclick="closeMobileNav()">NEW ARRIVALS</a></li>
+        <li><a href="#story" onclick="closeMobileNav()">OUR STORY</a></li>
+        <li><a href="#contact" onclick="closeMobileNav()">CONTACT</a></li>
+      </ul>
+    </div>
+    <div class="nav-overlay" id="navOverlay"></div>
+  </header>
+
+  <!-- HERO BANNER -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <!-- SVG background art — tree rings / topographic -->
+      <svg class="hero-art" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="rg1" cx="50%" cy="50%" r="60%">
+            <stop offset="0%" stop-color="#355E3B" stop-opacity="0.15"/>
+            <stop offset="100%" stop-color="#1F1F1F" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <rect width="1440" height="900" fill="#1F1F1F"/>
+        <ellipse cx="720" cy="450" rx="600" ry="380" fill="url(#rg1)"/>
+        <!-- Concentric ring lines -->
+        <circle cx="720" cy="450" r="80"  fill="none" stroke="#355E3B" stroke-width="0.5" opacity="0.3"/>
+        <circle cx="720" cy="450" r="160" fill="none" stroke="#355E3B" stroke-width="0.5" opacity="0.25"/>
+        <circle cx="720" cy="450" r="240" fill="none" stroke="#8B5E3C" stroke-width="0.5" opacity="0.2"/>
+        <circle cx="720" cy="450" r="320" fill="none" stroke="#8B5E3C" stroke-width="0.4" opacity="0.18"/>
+        <circle cx="720" cy="450" r="400" fill="none" stroke="#A66E38" stroke-width="0.4" opacity="0.15"/>
+        <circle cx="720" cy="450" r="490" fill="none" stroke="#A66E38" stroke-width="0.3" opacity="0.12"/>
+        <circle cx="720" cy="450" r="580" fill="none" stroke="#E6D7B9" stroke-width="0.3" opacity="0.08"/>
+        <circle cx="720" cy="450" r="680" fill="none" stroke="#E6D7B9" stroke-width="0.2" opacity="0.06"/>
+        <!-- Organic texture lines -->
+        <path d="M0,450 Q360,300 720,450 Q1080,600 1440,450" fill="none" stroke="#355E3B" stroke-width="0.5" opacity="0.15"/>
+        <path d="M0,380 Q360,520 720,380 Q1080,240 1440,380" fill="none" stroke="#8B5E3C" stroke-width="0.4" opacity="0.12"/>
+      </svg>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">DROP 003 — NOW LIVE</p>
+      <h1 class="hero-title">
+        <span class="hero-title-big">LOOM</span>
+        <span class="hero-title-sub">Rooted in Heritage.<br>Designed for Tomorrow.</span>
+      </h1>
+      <p class="hero-body">Inspired by Indian handloom traditions, natural dyes, and block printing. Limited run.</p>
+      <div class="hero-cta">
+        <a href="#collections" class="btn btn-primary">SHOP THE DROP</a>
+        <a href="#story" class="btn btn-ghost">OUR STORY</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE TICKER -->
+  <div class="ticker">
+    <div class="ticker-track">
+      <span>ROOTED IN HERITAGE</span><span class="dot">·</span>
+      <span>DESIGNED FOR TOMORROW</span><span class="dot">·</span>
+      <span>LIMITED DROPS</span><span class="dot">·</span>
+      <span>WEAR YOUR ROOTS</span><span class="dot">·</span>
+      <span>EVERY THREAD HAS A LEGACY</span><span class="dot">·</span>
+      <span>SUSTAINABLE STREETWEAR</span><span class="dot">·</span>
+      <span>ROOTED IN HERITAGE</span><span class="dot">·</span>
+      <span>DESIGNED FOR TOMORROW</span><span class="dot">·</span>
+      <span>LIMITED DROPS</span><span class="dot">·</span>
+      <span>WEAR YOUR ROOTS</span><span class="dot">·</span>
+      <span>EVERY THREAD HAS A LEGACY</span><span class="dot">·</span>
+      <span>SUSTAINABLE STREETWEAR</span><span class="dot">·</span>
+    </div>
+  </div>
+
+  <!-- CATEGORY GRID (like Escape Closet's big tile grid) -->
+  <section class="category-grid" id="new-arrivals">
+    <div class="section-header">
+      <h2 class="section-title">SHOP BY CATEGORY</h2>
+    </div>
+    <div class="cat-grid">
+      <a href="#tees" class="cat-tile cat-tall">
+        <div class="cat-bg" style="background-color:#2a3d2e;"></div>
+        <div class="cat-art">
+          <!-- SVG placeholder: oversized tee silhouette -->
+          <svg viewBox="0 0 200 260" fill="none" xmlns="http://www.w3.org/2000/svg" class="product-silhouette">
+            <path d="M60 30 L20 70 L50 80 L50 220 L150 220 L150 80 L180 70 L140 30 L120 50 C115 60 85 60 80 50 Z" fill="#355E3B" opacity="0.6"/>
+            <path d="M60 30 L20 70 L50 80 L50 220 L150 220 L150 80 L180 70 L140 30 L120 50 C115 60 85 60 80 50 Z" fill="none" stroke="#E6D7B9" stroke-width="1" opacity="0.4"/>
+            <!-- sashiko pattern hints -->
+            <line x1="70" y1="100" x2="130" y2="100" stroke="#A66E38" stroke-width="0.5" opacity="0.5"/>
+            <line x1="70" y1="115" x2="130" y2="115" stroke="#A66E38" stroke-width="0.5" opacity="0.5"/>
+            <line x1="70" y1="130" x2="130" y2="130" stroke="#A66E38" stroke-width="0.5" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="cat-label">
+          <span class="cat-name">OVERSIZED TEES</span>
+          <span class="cat-arrow">→</span>
+        </div>
+      </a>
+      <div class="cat-stack">
+        <a href="#hoodies" class="cat-tile">
+          <div class="cat-bg" style="background-color:#3d2a1a;"></div>
+          <div class="cat-art">
+            <svg viewBox="0 0 200 240" fill="none" xmlns="http://www.w3.org/2000/svg" class="product-silhouette">
+              <path d="M70 20 Q100 10 130 20 L155 40 L180 60 L165 75 L155 65 L155 210 L45 210 L45 65 L35 75 L20 60 L45 40 Z" fill="#8B5E3C" opacity="0.5"/>
+              <circle cx="100" cy="28" r="12" fill="none" stroke="#E6D7B9" stroke-width="1" opacity="0.4"/>
+              <path d="M70 20 Q100 10 130 20 L155 40 L180 60 L165 75 L155 65 L155 210 L45 210 L45 65 L35 75 L20 60 L45 40 Z" fill="none" stroke="#E6D7B9" stroke-width="0.8" opacity="0.3"/>
+            </svg>
+          </div>
+          <div class="cat-label">
+            <span class="cat-name">HOODIES</span>
+            <span class="cat-arrow">→</span>
+          </div>
+        </a>
+        <a href="#cargo" class="cat-tile">
+          <div class="cat-bg" style="background-color:#1a2a1a;"></div>
+          <div class="cat-art">
+            <svg viewBox="0 0 200 260" fill="none" xmlns="http://www.w3.org/2000/svg" class="product-silhouette">
+              <path d="M60 20 L140 20 L150 120 L170 240 L130 240 L110 160 L90 160 L70 240 L30 240 L50 120 Z" fill="#355E3B" opacity="0.5"/>
+              <!-- pocket -->
+              <rect x="65" y="70" width="28" height="22" rx="1" fill="none" stroke="#A66E38" stroke-width="0.8" opacity="0.6"/>
+              <rect x="107" y="70" width="28" height="22" rx="1" fill="none" stroke="#A66E38" stroke-width="0.8" opacity="0.6"/>
+              <path d="M60 20 L140 20 L150 120 L170 240 L130 240 L110 160 L90 160 L70 240 L30 240 L50 120 Z" fill="none" stroke="#E6D7B9" stroke-width="0.8" opacity="0.3"/>
+            </svg>
+          </div>
+          <div class="cat-label">
+            <span class="cat-name">CARGO PANTS</span>
+            <span class="cat-arrow">→</span>
+          </div>
+        </a>
+      </div>
+      <a href="#accessories" class="cat-tile cat-tall">
+        <div class="cat-bg" style="background-color:#2a1f0a;"></div>
+        <div class="cat-art">
+          <svg viewBox="0 0 200 260" fill="none" xmlns="http://www.w3.org/2000/svg" class="product-silhouette">
+            <!-- bag shape -->
+            <rect x="40" y="80" width="120" height="150" rx="6" fill="#A66E38" opacity="0.4"/>
+            <rect x="40" y="80" width="120" height="150" rx="6" fill="none" stroke="#E6D7B9" stroke-width="0.8" opacity="0.4"/>
+            <!-- strap -->
+            <path d="M70 80 Q100 40 130 80" fill="none" stroke="#E6D7B9" stroke-width="2" opacity="0.5"/>
+            <!-- geometric pattern -->
+            <rect x="65" y="110" width="70" height="45" rx="2" fill="none" stroke="#A66E38" stroke-width="0.6" opacity="0.6"/>
+            <line x1="65" y1="132" x2="135" y2="132" stroke="#A66E38" stroke-width="0.5" opacity="0.5"/>
+            <line x1="100" y1="110" x2="100" y2="155" stroke="#A66E38" stroke-width="0.5" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="cat-label">
+          <span class="cat-name">ACCESSORIES</span>
+          <span class="cat-arrow">→</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- HERO BANNER 2 — SPLIT (Escape Closet "shop for him / her" style) -->
+  <section class="split-banner">
+    <div class="split-panel split-dark">
+      <div class="split-bg" style="background:#1a2a1e;"></div>
+      <div class="split-art">
+        <svg viewBox="0 0 600 700" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;position:absolute;top:0;left:0;opacity:0.4;">
+          <circle cx="300" cy="350" r="250" fill="none" stroke="#355E3B" stroke-width="0.8"/>
+          <circle cx="300" cy="350" r="180" fill="none" stroke="#355E3B" stroke-width="0.6"/>
+          <circle cx="300" cy="350" r="110" fill="none" stroke="#A66E38" stroke-width="0.5"/>
+          <line x1="0" y1="350" x2="600" y2="350" stroke="#355E3B" stroke-width="0.4" opacity="0.5"/>
+          <line x1="300" y1="0" x2="300" y2="700" stroke="#355E3B" stroke-width="0.4" opacity="0.5"/>
+        </svg>
+      </div>
+      <div class="split-content">
+        <p class="split-eyebrow">001 — INDIGO</p>
+        <h2 class="split-title">WEAR<br>YOUR<br>ROOTS.</h2>
+        <a href="#drop001" class="btn btn-outline-light">SHOP NOW</a>
+      </div>
+    </div>
+    <div class="split-panel split-warm">
+      <div class="split-bg" style="background:#2a1a0a;"></div>
+      <div class="split-art">
+        <svg viewBox="0 0 600 700" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;position:absolute;top:0;left:0;opacity:0.4;">
+          <!-- Moroccan tile inspired -->
+          <pattern id="tile" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
+            <path d="M30 0 L60 30 L30 60 L0 30 Z" fill="none" stroke="#8B5E3C" stroke-width="0.6"/>
+            <circle cx="30" cy="30" r="10" fill="none" stroke="#A66E38" stroke-width="0.4"/>
+          </pattern>
+          <rect width="600" height="700" fill="url(#tile)" opacity="0.6"/>
+        </svg>
+      </div>
+      <div class="split-content">
+        <p class="split-eyebrow">002 — MOSAIC</p>
+        <h2 class="split-title">EVERY<br>THREAD<br>TELLS.</h2>
+        <a href="#drop002" class="btn btn-outline-light">SHOP NOW</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLECTIONS SECTION -->
+  <section class="collections-section" id="collections">
+    <div class="section-header">
+      <h2 class="section-title">ALL DROPS</h2>
+      <a href="#collections" class="view-all-link">VIEW ALL →</a>
+    </div>
+    <div class="drops-grid">
+
+      <div class="drop-card" id="drop001">
+        <div class="drop-card-img">
+          <div class="drop-card-art" style="background:#0d1a1f;">
+            <svg viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+              <!-- Indigo / sashiko inspired -->
+              <rect width="400" height="500" fill="#0d1a1f"/>
+              <line x1="0" y1="50"  x2="400" y2="50"  stroke="#1a3a5c" stroke-width="8"/>
+              <line x1="0" y1="100" x2="400" y2="100" stroke="#1a3a5c" stroke-width="4"/>
+              <line x1="0" y1="140" x2="400" y2="140" stroke="#1a3a5c" stroke-width="8"/>
+              <line x1="0" y1="180" x2="400" y2="180" stroke="#1a3a5c" stroke-width="4"/>
+              <line x1="0" y1="230" x2="400" y2="230" stroke="#1a3a5c" stroke-width="8"/>
+              <line x1="0" y1="270" x2="400" y2="270" stroke="#1a3a5c" stroke-width="4"/>
+              <!-- Japanese wave motif -->
+              <path d="M0,320 Q50,290 100,320 Q150,350 200,320 Q250,290 300,320 Q350,350 400,320" fill="none" stroke="#2a4a7c" stroke-width="3"/>
+              <path d="M0,350 Q50,320 100,350 Q150,380 200,350 Q250,320 300,350 Q350,380 400,350" fill="none" stroke="#2a4a7c" stroke-width="2"/>
+              <!-- Center text -->
+              <text x="200" y="460" text-anchor="middle" font-family="'Bebas Neue'" font-size="72" fill="#E6D7B9" opacity="0.9" letter-spacing="8">INDIGO</text>
+            </svg>
+          </div>
+          <div class="drop-card-badge">DROP 001</div>
+        </div>
+        <div class="drop-card-info">
+          <div>
+            <p class="drop-inspiration">Inspired by Japanese indigo dyeing & sashiko stitching</p>
+            <h3 class="drop-name">INDIGO</h3>
+            <p class="drop-palette">
+              <span class="swatch" style="background:#1a3a5c;" title="Indigo"></span>
+              <span class="swatch" style="background:#8a8a8a;" title="Stone Grey"></span>
+              <span class="swatch" style="background:#f5f0e0;" title="Cream"></span>
+              <span class="swatch" style="background:#0d1a2a;" title="Deep Navy"></span>
+            </p>
+          </div>
+          <div class="drop-products">
+            <span>Indigo Tee</span>
+            <span>Sashiko Hoodie</span>
+            <span>Wave Cargo</span>
+            <span>Dyed Utility Shirt</span>
+          </div>
+          <a href="#drop001" class="btn btn-primary btn-sm">SHOP DROP 001</a>
+        </div>
+      </div>
+
+      <div class="drop-card" id="drop002">
+        <div class="drop-card-img">
+          <div class="drop-card-art" style="background:#1a0e06;">
+            <svg viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+              <rect width="400" height="500" fill="#1a0e06"/>
+              <!-- Moroccan tile pattern -->
+              <defs>
+                <pattern id="mosaic" x="0" y="0" width="80" height="80" patternUnits="userSpaceOnUse">
+                  <path d="M40 0 L80 40 L40 80 L0 40 Z" fill="none" stroke="#c17a3a" stroke-width="1.5"/>
+                  <circle cx="40" cy="40" r="16" fill="none" stroke="#8B5E3C" stroke-width="1"/>
+                  <path d="M40 24 L56 40 L40 56 L24 40 Z" fill="none" stroke="#c17a3a" stroke-width="0.8"/>
+                </pattern>
+              </defs>
+              <rect width="400" height="500" fill="url(#mosaic)" opacity="0.7"/>
+              <text x="200" y="460" text-anchor="middle" font-family="'Bebas Neue'" font-size="62" fill="#E6D7B9" opacity="0.9" letter-spacing="6">MOSAIC</text>
+            </svg>
+          </div>
+          <div class="drop-card-badge">DROP 002</div>
+        </div>
+        <div class="drop-card-info">
+          <div>
+            <p class="drop-inspiration">Inspired by Moroccan geometric tiles & zellige patterns</p>
+            <h3 class="drop-name">MOSAIC</h3>
+            <p class="drop-palette">
+              <span class="swatch" style="background:#c1612a;" title="Terracotta"></span>
+              <span class="swatch" style="background:#d4b483;" title="Sand"></span>
+              <span class="swatch" style="background:#2a7a6a;" title="Teal"></span>
+              <span class="swatch" style="background:#f5f0e0;" title="Cream"></span>
+            </p>
+          </div>
+          <div class="drop-products">
+            <span>Mosaic Tee</span>
+            <span>Kasbah Hoodie</span>
+            <span>Atlas Cargo</span>
+            <span>Desert Overshirt</span>
+          </div>
+          <a href="#drop002" class="btn btn-primary btn-sm">SHOP DROP 002</a>
+        </div>
+      </div>
+
+      <div class="drop-card featured-drop" id="drop003">
+        <div class="drop-card-img">
+          <div class="drop-card-art" style="background:#1a1205;">
+            <svg viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+              <rect width="400" height="500" fill="#1a1205"/>
+              <!-- Block print / handloom inspired -->
+              <defs>
+                <pattern id="blockprint" x="0" y="0" width="70" height="70" patternUnits="userSpaceOnUse">
+                  <rect x="5" y="5" width="60" height="60" fill="none" stroke="#b8860b" stroke-width="1"/>
+                  <circle cx="35" cy="35" r="20" fill="none" stroke="#8B0000" stroke-width="0.8"/>
+                  <path d="M15 35 L55 35 M35 15 L35 55" stroke="#4a6741" stroke-width="0.6"/>
+                </pattern>
+              </defs>
+              <rect width="400" height="500" fill="url(#blockprint)" opacity="0.6"/>
+              <text x="200" y="455" text-anchor="middle" font-family="'Bebas Neue'" font-size="72" fill="#E6D7B9" opacity="0.95" letter-spacing="10">LOOM</text>
+              <text x="200" y="490" text-anchor="middle" font-family="'Space Grotesk'" font-size="12" fill="#A66E38" opacity="0.8" letter-spacing="4">NEW DROP</text>
+            </svg>
+          </div>
+          <div class="drop-card-badge new-badge">NEW — DROP 003</div>
+        </div>
+        <div class="drop-card-info">
+          <div>
+            <p class="drop-inspiration">Inspired by Indian handloom, natural dyes & block printing</p>
+            <h3 class="drop-name">LOOM</h3>
+            <p class="drop-palette">
+              <span class="swatch" style="background:#b8860b;" title="Mustard"></span>
+              <span class="swatch" style="background:#1a3a5c;" title="Indigo"></span>
+              <span class="swatch" style="background:#8B0000;" title="Maroon"></span>
+              <span class="swatch" style="background:#f5f0e0;" title="Ivory"></span>
+              <span class="swatch" style="background:#4a6741;" title="Olive"></span>
+            </p>
+          </div>
+          <div class="drop-products">
+            <span>Loom Tee</span>
+            <span>Heritage Hoodie</span>
+            <span>Thread Cargo</span>
+            <span>Artisan Overshirt</span>
+          </div>
+          <a href="#drop003" class="btn btn-primary btn-sm">SHOP DROP 003</a>
+        </div>
+      </div>
+
+      <div class="drop-card" id="drop004">
+        <div class="drop-card-img">
+          <div class="drop-card-art" style="background:#101410;">
+            <svg viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+              <rect width="400" height="500" fill="#101410"/>
+              <!-- Nordic / runic mountain lines -->
+              <path d="M0,400 L100,200 L200,300 L280,100 L400,350 L400,500 L0,500 Z" fill="#1a2a1a" opacity="0.8"/>
+              <path d="M0,420 L100,220 L200,320 L280,120 L400,370" fill="none" stroke="#355E3B" stroke-width="1.5"/>
+              <!-- Rune marks -->
+              <text x="80"  y="170" font-family="serif" font-size="28" fill="#E6D7B9" opacity="0.4">ᚱ</text>
+              <text x="180" y="130" font-family="serif" font-size="28" fill="#E6D7B9" opacity="0.4">ᚢ</text>
+              <text x="260" y="100" font-family="serif" font-size="28" fill="#E6D7B9" opacity="0.4">ᚾ</text>
+              <text x="310" y="160" font-family="serif" font-size="28" fill="#E6D7B9" opacity="0.4">ᛖ</text>
+              <text x="200" y="460" text-anchor="middle" font-family="'Bebas Neue'" font-size="72" fill="#E6D7B9" opacity="0.9" letter-spacing="10">RUNE</text>
+            </svg>
+          </div>
+          <div class="drop-card-badge">DROP 004</div>
+        </div>
+        <div class="drop-card-info">
+          <div>
+            <p class="drop-inspiration">Inspired by Nordic runic carvings & mountain landscapes</p>
+            <h3 class="drop-name">RUNE</h3>
+            <p class="drop-palette">
+              <span class="swatch" style="background:#2a2a2a;" title="Charcoal"></span>
+              <span class="swatch" style="background:#9a9a9a;" title="Stone"></span>
+              <span class="swatch" style="background:#355E3B;" title="Forest Green"></span>
+              <span class="swatch" style="background:#c5d5e0;" title="Ice Grey"></span>
+            </p>
+          </div>
+          <div class="drop-products">
+            <span>Rune Hoodie</span>
+            <span>North Tee</span>
+            <span>Glacier Cargo</span>
+            <span>Pine Utility Jacket</span>
+          </div>
+          <a href="#drop004" class="btn btn-primary btn-sm">SHOP DROP 004</a>
+        </div>
+      </div>
+
+      <div class="drop-card" id="drop005">
+        <div class="drop-card-img">
+          <div class="drop-card-art" style="background:#1a1505;">
+            <svg viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+              <rect width="400" height="500" fill="#1a1505"/>
+              <!-- Dune waves -->
+              <path d="M0,300 Q100,250 200,300 Q300,350 400,300 L400,500 L0,500 Z" fill="#2a2010" opacity="0.9"/>
+              <path d="M0,340 Q100,290 200,340 Q300,390 400,340 L400,500 L0,500 Z" fill="#3a3010" opacity="0.8"/>
+              <path d="M0,380 Q100,330 200,380 Q300,430 400,380 L400,500 L0,500 Z" fill="#4a4010" opacity="0.7"/>
+              <!-- Tuareg cross symbol -->
+              <path d="M200,100 L200,220 M140,160 L260,160" stroke="#A66E38" stroke-width="2" opacity="0.7"/>
+              <circle cx="200" cy="160" r="40" fill="none" stroke="#A66E38" stroke-width="1" opacity="0.5"/>
+              <circle cx="200" cy="160" r="8" fill="#A66E38" opacity="0.6"/>
+              <text x="200" y="460" text-anchor="middle" font-family="'Bebas Neue'" font-size="60" fill="#E6D7B9" opacity="0.9" letter-spacing="6">SAHARA</text>
+            </svg>
+          </div>
+          <div class="drop-card-badge">DROP 005</div>
+        </div>
+        <div class="drop-card-info">
+          <div>
+            <p class="drop-inspiration">Inspired by Tuareg artistry & desert landscapes</p>
+            <h3 class="drop-name">SAHARA</h3>
+            <p class="drop-palette">
+              <span class="swatch" style="background:#d4b483;" title="Sand"></span>
+              <span class="swatch" style="background:#A66E38;" title="Copper"></span>
+              <span class="swatch" style="background:#1F1F1F;" title="Black"></span>
+              <span class="swatch" style="background:#4a6741;" title="Olive"></span>
+            </p>
+          </div>
+          <div class="drop-products">
+            <span>Coming soon</span>
+          </div>
+          <a href="#drop005" class="btn btn-ghost btn-sm">NOTIFY ME</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BRAND STORY SECTION -->
+  <section class="story-section" id="story">
+    <div class="story-inner">
+      <div class="story-text">
+        <p class="story-eyebrow">THE PHILOSOPHY</p>
+        <h2 class="story-title">Not replicas.<br>Not costumes.<br>Not traditional clothing.</h2>
+        <p class="story-body">ROOT THEORY studies the architecture, craftsmanship, landscapes, folklore, and artistic traditions of different cultures — and reimagines them into modern oversized silhouettes, graphics, embroidery, and prints.</p>
+        <p class="story-body">Every collection tells a story. Every design has a purpose. Every thread connects the past to the future.</p>
+        <div class="story-values">
+          <div class="value-item">
+            <span class="value-icon">🌱</span>
+            <span>Sustainability before trends</span>
+          </div>
+          <div class="value-item">
+            <span class="value-icon">🏺</span>
+            <span>Respect for cultural heritage</span>
+          </div>
+          <div class="value-item">
+            <span class="value-icon">✦</span>
+            <span>Authentic storytelling</span>
+          </div>
+          <div class="value-item">
+            <span class="value-icon">🧵</span>
+            <span>Ethical craftsmanship</span>
+          </div>
+        </div>
+        <a href="#story" class="btn btn-primary" style="margin-top:2rem;">READ OUR STORY</a>
+      </div>
+      <div class="story-visual">
+        <svg viewBox="0 0 480 560" fill="none" xmlns="http://www.w3.org/2000/svg" class="story-art">
+          <!-- Large tree ring motif -->
+          <circle cx="240" cy="280" r="220" fill="none" stroke="#355E3B" stroke-width="1" opacity="0.25"/>
+          <circle cx="240" cy="280" r="180" fill="none" stroke="#355E3B" stroke-width="1" opacity="0.3"/>
+          <circle cx="240" cy="280" r="145" fill="none" stroke="#8B5E3C" stroke-width="1.2" opacity="0.35"/>
+          <circle cx="240" cy="280" r="110" fill="none" stroke="#8B5E3C" stroke-width="1.2" opacity="0.4"/>
+          <circle cx="240" cy="280" r="78"  fill="none" stroke="#A66E38" stroke-width="1.5" opacity="0.5"/>
+          <circle cx="240" cy="280" r="48"  fill="none" stroke="#A66E38" stroke-width="2" opacity="0.6"/>
+          <circle cx="240" cy="280" r="22"  fill="none" stroke="#E6D7B9" stroke-width="2" opacity="0.7"/>
+          <circle cx="240" cy="280" r="7"   fill="#A66E38" opacity="0.9"/>
+          <!-- Radial lines -->
+          <line x1="240" y1="60"  x2="240" y2="500" stroke="#355E3B" stroke-width="0.4" opacity="0.2"/>
+          <line x1="20"  y1="280" x2="460" y2="280" stroke="#355E3B" stroke-width="0.4" opacity="0.2"/>
+          <line x1="84"  y1="124" x2="396" y2="436" stroke="#355E3B" stroke-width="0.3" opacity="0.15"/>
+          <line x1="396" y1="124" x2="84"  y2="436" stroke="#355E3B" stroke-width="0.3" opacity="0.15"/>
+          <!-- Text around the rings -->
+          <text x="240" y="52" text-anchor="middle" font-family="'Space Grotesk'" font-size="11" fill="#E6D7B9" opacity="0.5" letter-spacing="3">ROOTED IN HERITAGE</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUSTAINABILITY SECTION -->
+  <section class="sustainability-section">
+    <div class="sus-inner">
+      <div class="sus-header">
+        <p class="sus-eyebrow">OUR COMMITMENT</p>
+        <h2 class="sus-title">FASHION WITH A<br><span class="accent-text">CONSCIENCE</span></h2>
+      </div>
+      <div class="sus-grid">
+        <div class="sus-item">
+          <div class="sus-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="40" height="40">
+              <circle cx="24" cy="24" r="20" stroke="#355E3B" stroke-width="1.5"/>
+              <path d="M24 14 C16 18 14 28 24 34 C34 28 32 18 24 14Z" fill="#355E3B" opacity="0.5"/>
+            </svg>
+          </div>
+          <h4>Organic Cotton</h4>
+          <p>Grown without harmful chemicals</p>
+        </div>
+        <div class="sus-item">
+          <div class="sus-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="40" height="40">
+              <path d="M24 8 L40 36 L8 36 Z" fill="none" stroke="#8B5E3C" stroke-width="1.5"/>
+              <circle cx="24" cy="28" r="6" fill="#8B5E3C" opacity="0.4"/>
+            </svg>
+          </div>
+          <h4>Natural Dyes</h4>
+          <p>Plant-based, water-saving process</p>
+        </div>
+        <div class="sus-item">
+          <div class="sus-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="40" height="40">
+              <rect x="8" y="16" width="32" height="24" rx="3" fill="none" stroke="#A66E38" stroke-width="1.5"/>
+              <path d="M16 16 L16 12 C16 9 32 9 32 12 L32 16" fill="none" stroke="#A66E38" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h4>Plastic-Free Packaging</h4>
+          <p>Every order arrives sustainably</p>
+        </div>
+        <div class="sus-item">
+          <div class="sus-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="40" height="40">
+              <path d="M24 8 C24 8 8 16 8 28 C8 36 16 40 24 40 C32 40 40 36 40 28 C40 16 24 8 24 8Z" fill="none" stroke="#355E3B" stroke-width="1.5"/>
+              <path d="M24 40 L24 20" stroke="#355E3B" stroke-width="1.2"/>
+              <path d="M14 26 L24 20 L34 26" fill="none" stroke="#355E3B" stroke-width="1.2"/>
+            </svg>
+          </div>
+          <h4>Limited Production</h4>
+          <p>No overstock. No waste. Ever.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM / COMMUNITY SECTION -->
+  <section class="community-section">
+    <div class="community-inner">
+      <p class="community-eyebrow">@roottheory</p>
+      <h2 class="community-title">WEAR YOUR ROOTS 🌿</h2>
+      <p class="community-body">Tag us and be part of the living archive.</p>
+      <a href="https://instagram.com" target="_blank" class="btn btn-primary">FOLLOW ON INSTAGRAM</a>
+      <div class="ig-placeholder-grid">
+        <!-- Placeholder tiles styled as Instagram posts -->
+        <div class="ig-tile" style="background:#1a2a1e;">
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+            <rect width="200" height="200" fill="#1a2a1e"/>
+            <circle cx="100" cy="100" r="70" fill="none" stroke="#355E3B" stroke-width="1" opacity="0.5"/>
+            <circle cx="100" cy="100" r="45" fill="none" stroke="#355E3B" stroke-width="0.8" opacity="0.4"/>
+            <circle cx="100" cy="100" r="20" fill="#355E3B" opacity="0.3"/>
+          </svg>
+        </div>
+        <div class="ig-tile" style="background:#1a1205;">
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+            <rect width="200" height="200" fill="#1a1205"/>
+            <defs>
+              <pattern id="ig2" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+                <path d="M20 0 L40 20 L20 40 L0 20 Z" fill="none" stroke="#8B5E3C" stroke-width="0.8"/>
+              </pattern>
+            </defs>
+            <rect width="200" height="200" fill="url(#ig2)" opacity="0.7"/>
+          </svg>
+        </div>
+        <div class="ig-tile" style="background:#101410;">
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+            <rect width="200" height="200" fill="#101410"/>
+            <path d="M0,160 Q50,120 100,160 Q150,200 200,160 L200,200 L0,200 Z" fill="#355E3B" opacity="0.4"/>
+            <path d="M0,140 Q50,100 100,140 Q150,180 200,140" fill="none" stroke="#355E3B" stroke-width="1.5"/>
+            <text x="100" y="80" text-anchor="middle" font-family="'Bebas Neue'" font-size="32" fill="#E6D7B9" opacity="0.6" letter-spacing="4">ROOT</text>
+            <text x="100" y="112" text-anchor="middle" font-family="'Bebas Neue'" font-size="32" fill="#E6D7B9" opacity="0.6" letter-spacing="4">THEORY</text>
+          </svg>
+        </div>
+        <div class="ig-tile" style="background:#1a1505;">
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+            <rect width="200" height="200" fill="#1a1505"/>
+            <path d="M100,30 L100,170 M30,100 L170,100" stroke="#A66E38" stroke-width="1.5" opacity="0.5"/>
+            <circle cx="100" cy="100" r="50" fill="none" stroke="#A66E38" stroke-width="1" opacity="0.4"/>
+            <circle cx="100" cy="100" r="12" fill="#A66E38" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="ig-tile" style="background:#0d1a1f;">
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+            <rect width="200" height="200" fill="#0d1a1f"/>
+            <line x1="0" y1="40"  x2="200" y2="40"  stroke="#1a3a5c" stroke-width="5"/>
+            <line x1="0" y1="80"  x2="200" y2="80"  stroke="#1a3a5c" stroke-width="3"/>
+            <line x1="0" y1="120" x2="200" y2="120" stroke="#1a3a5c" stroke-width="5"/>
+            <line x1="0" y1="160" x2="200" y2="160" stroke="#1a3a5c" stroke-width="3"/>
+            <text x="100" y="195" text-anchor="middle" font-family="'Bebas Neue'" font-size="28" fill="#E6D7B9" opacity="0.8" letter-spacing="5">INDIGO</text>
+          </svg>
+        </div>
+        <div class="ig-tile" style="background:#1a2a1e;">
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+            <rect width="200" height="200" fill="#1a2a1e"/>
+            <defs>
+              <pattern id="ig6" x="0" y="0" width="35" height="35" patternUnits="userSpaceOnUse">
+                <rect x="3" y="3" width="29" height="29" fill="none" stroke="#355E3B" stroke-width="0.6"/>
+                <circle cx="17.5" cy="17.5" r="9" fill="none" stroke="#A66E38" stroke-width="0.4"/>
+              </pattern>
+            </defs>
+            <rect width="200" height="200" fill="url(#ig6)" opacity="0.8"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EMAIL SIGNUP -->
+  <section class="email-section">
+    <div class="email-inner">
+      <p class="email-eyebrow">THE INSIDE SCOOP</p>
+      <h2 class="email-title">BE FIRST TO KNOW</h2>
+      <p class="email-body">Drop alerts. Behind-the-design stories. Zero spam.</p>
+      <form class="email-form" onsubmit="handleEmail(event)">
+        <input type="email" placeholder="your@email.com" class="email-input" required />
+        <button type="submit" class="btn btn-primary">SUBSCRIBE</button>
+      </form>
+      <p class="email-fine">By subscribing you agree to our privacy policy. Unsubscribe anytime.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <svg class="footer-logo-svg" viewBox="0 0 220 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <circle cx="24" cy="24" r="14" stroke="currentColor" stroke-width="1" fill="none"/>
+          <circle cx="24" cy="24" r="8" stroke="currentColor" stroke-width="0.8" fill="none"/>
+          <circle cx="24" cy="24" r="3" fill="currentColor"/>
+          <text x="54" y="20" font-family="'Bebas Neue', sans-serif" font-size="18" fill="currentColor" letter-spacing="3">ROOT</text>
+          <text x="54" y="40" font-family="'Bebas Neue', sans-serif" font-size="18" fill="currentColor" letter-spacing="3">THEORY</text>
+        </svg>
+        <p class="footer-tagline">Rooted in Heritage.<br>Designed for Tomorrow.</p>
+        <p class="footer-contact">roottheory@gmail.com</p>
+        <p class="footer-contact">Mon – Sun · 10 AM – 10 PM</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h5>EXPLORE</h5>
+          <ul>
+            <li><a href="#collections">All Collections</a></li>
+            <li><a href="#drop001">001 — Indigo</a></li>
+            <li><a href="#drop002">002 — Mosaic</a></li>
+            <li><a href="#drop003">003 — Loom</a></li>
+            <li><a href="#drop004">004 — Rune</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>COMPANY</h5>
+          <ul>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#sustainability">Sustainability</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#">Journal</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>POLICIES</h5>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Shipping Policy</a></li>
+            <li><a href="#">Return Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>FOLLOW</h5>
+          <ul>
+            <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
+            <li><a href="#" target="_blank">Pinterest</a></li>
+            <li><a href="#" target="_blank">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 ROOT THEORY®. All Rights Reserved.</p>
+      <p class="footer-sub">Premium Sustainable Streetwear · Limited Drops · Worldwide</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
